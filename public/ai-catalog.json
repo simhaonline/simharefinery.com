@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schemas.org/draft/2020-12/schema",
+  "name": "Simha Precious Metals",
+  "description": "Industrial Precious Metals Refinery & ISO 17025 Accredited Laboratories in Dubai & Sharjah, UAE",
+  "url": "https://simharefinery.com",
+  "provider": {
+    "name": "Simha Precious Metals LLC",
+    "url": "https://simharefinery.com",
+    "jurisdiction": "United Arab Emirates",
+    "headquarters": "Dubai, UAE",
+    "vault": "Sharjah, UAE"
+  },
+  "endpoints": [
+    {
+      "name": "Bullion Verification API",
+      "path": "/api/v1/verify/{serial}",
+      "method": "GET",
+      "description": "Verify physical bullion ingot authenticity, certified fineness, melt date, and custody ledger by serial number"
+    },
+    {
+      "name": "Dealing Desk Requisition Intake",
+      "path": "/api/v1/contact",
+      "method": "POST",
+      "description": "Submit bullion procurement and refining requests to the central dealing desk"
+    }
+  ]
+}

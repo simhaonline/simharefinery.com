@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /erp
+Disallow: /portal
+Disallow: /admin
+
+Sitemap: https://simharefinery.com/sitemap.xml

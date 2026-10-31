@@ -1,0 +1,15 @@
+# Simha Precious Metals LLC
+
+> Industrial Precious Metals Refinery & ISO 17025 Accredited Laboratories in Dubai & Sharjah, United Arab Emirates.
+
+Simha Precious Metals LLC operates specialized precious metals hydrometallurgical refining, induction smelting, and analytical fire assay cupellation laboratories in the United Arab Emirates.
+
+## Core Operations & Verification
+
+- [Home & Bullion Verification](https://simharefinery.com/): Official portal and physical bullion verification engine.
+- [Refinery & Laboratory Services](https://simharefinery.com/services): Aqua regia chemical refining (999.9 purity), electrolytic silver parting (999.0 purity), ISO 17025 fire assay cupellation, and industrial gemstone/catalyst recovery.
+- [Certified Bullion Products](https://simharefinery.com/products): 1 Kilo Cast Gold Bars (999.9 Fine Gold), 100g Minted Ingots in tamper-evident security CertiPack, 10 Tola TT Bars (Dubai Regional Standard), and 1 Kilo Cast Silver Bars (999.0 Fine Silver).
+- [Central Vault Ledger Verification](https://simharefinery.com/verify): Cryptographic verification of laser-etched bar serial numbers, melt dates, certified assay fineness, and chain of custody milestones.
+- [Melt & Purity Settlement Calculator](https://simharefinery.com/calculator): Real-time refining yield and payable metal weight calculator with Dubai Fixing live rates.
+- [Governance & Compliance](https://simharefinery.com/compliance): OECD Due Diligence Guidance for Responsible Supply Chains, UAE AML/CFT Cabinet Decision No. 10 (2019), and LBMA-aligned responsible sourcing standards.
+- [Executive Dealing Desk](https://simharefinery.com/contact): Direct settlement and institutional bullion procurement inquiries.

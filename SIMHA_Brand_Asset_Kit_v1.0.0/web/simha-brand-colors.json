@@ -1,0 +1,14 @@
+{
+  "source": "Official SIMHA image sources supplied for this kit; horizontal master",
+  "palette": {
+    "navy": "#2E3761",
+    "gold": "#FBBA03",
+    "yellow": "#E8E006",
+    "green": "#88BD31",
+    "turquoise": "#16A7B5",
+    "orange": "#F18D58",
+    "blue": "#156BA6"
+  },
+  "original_vertical_navy": "#344069",
+  "note": "The supplied vertical and horizontal logo PNGs have small differences in channel values. Source palettes are preserved in faithful masters."
+}

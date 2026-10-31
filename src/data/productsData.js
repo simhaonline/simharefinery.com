@@ -1,0 +1,180 @@
+export const PRODUCTS = [
+  {
+    id: 'gold-cast-1kg',
+    name: '1 Kilogram Cast Gold Bar',
+    metal: 'gold',
+    type: 'cast',
+    purity: '999.9 Fineness (24 Karat)',
+    finenessNumber: 999.9,
+    weight: '1,000 g / 32.1507 oz t',
+    dimensions: '116.5 x 51.5 x 9.5 mm',
+    serialFormat: 'SR-XXXX-9999-AU',
+    packaging: 'Armored Vault Seal & Holographic Certificate',
+    description: 'The global benchmark for institutional wealth preservation. Each bar is traditionally hand-poured, precision-weighed, and stamped with the iconic Simha Refinery Lion crest, fineness hallmark, and individual serial number.',
+    features: [
+      'Individually numbered with laser deep-engraving',
+      'Accompanied by signed assayer certificate',
+      'UAE Good Delivery specification compliant',
+      'Eligible for secure storage in Dubai institutional vaults'
+    ],
+    badge: 'Institutional Benchmark',
+    spotMultiplier: 1000 / 31.1034768,
+    premiumPercent: 0.8
+  },
+  {
+    id: 'gold-minted-100g',
+    name: '100 Gram Minted Gold Bar',
+    metal: 'gold',
+    type: 'minted',
+    purity: '999.9 Fineness (24 Karat)',
+    finenessNumber: 999.9,
+    weight: '100.0 g / 3.215 oz t',
+    dimensions: '55.0 x 31.0 x 3.2 mm',
+    serialFormat: 'SR-100M-XXXX',
+    packaging: 'Tamper-Evident CertiCard with Micro-Security Hologram',
+    description: 'Flawlessly struck minted ingot featuring mirror-polished fields and satin relief detailing. Encased in a tamper-evident blister card with integrated ultraviolet security fibers and anti-peel seals.',
+    features: [
+      'Proof-quality finish with frosted Simha lion heraldry',
+      'Dual serial number visible on both bar and certicard',
+      'Quick QR authentication link to digital assay record',
+      'Zero risk of touch damage or oxidation'
+    ],
+    badge: 'Best Seller',
+    spotMultiplier: 100 / 31.1034768,
+    premiumPercent: 1.4
+  },
+  {
+    id: 'gold-cast-500g',
+    name: '500 Gram Cast Gold Bar',
+    metal: 'gold',
+    type: 'cast',
+    purity: '999.9 Fineness (24 Karat)',
+    finenessNumber: 999.9,
+    weight: '500.0 g / 16.075 oz t',
+    dimensions: '91.0 x 41.0 x 7.8 mm',
+    serialFormat: 'SR-500C-XXXX',
+    packaging: 'Security Velvet Pouch & Laminated Assay Certificate',
+    description: 'Half-kilogram classic hand-cast ingot offering an optimal balance between liquidity and bulk value storage for regional bullion houses and family offices.',
+    features: [
+      'Classic rounded cast bar finish with unique cooling ripples',
+      'Double fire-assayed for certified 999.9 fineness',
+      'Independently verifiable online via serial portal',
+      'Immediate liquidity across Dubai Gold Souk'
+    ],
+    badge: 'Private Wealth',
+    spotMultiplier: 500 / 31.1034768,
+    premiumPercent: 1.0
+  },
+  {
+    id: 'gold-tola-tt',
+    name: 'Ten Tola (TT) Cast Bar',
+    metal: 'gold',
+    type: 'cast',
+    purity: '999.0 Fineness (24 Karat)',
+    finenessNumber: 999.0,
+    weight: '116.64 g / 3.75 oz t (10 Tola)',
+    dimensions: '42.0 x 24.5 x 6.5 mm',
+    serialFormat: 'SR-10TT-XXXX',
+    packaging: 'Traditional Acrylic Casket with Hallmark Stamp',
+    description: 'The legendary standard bar of the Middle East, India, and East Africa trade routes. Renowned for its distinctive beveled edge geometry and hand-cast bullion character.',
+    features: [
+      'Standard 10 Tola trade bar universally accepted in the GCC',
+      'Clean stamped weights in both grams and tolas',
+      'High liquidity with lowest buy-back spread',
+      'Classic tactile bullion heritage'
+    ],
+    badge: 'Regional Standard',
+    spotMultiplier: 116.638 / 31.1034768,
+    premiumPercent: 1.2
+  },
+  {
+    id: 'gold-coin-1oz',
+    name: '1 oz Simha Majestic Lion Coin',
+    metal: 'gold',
+    type: 'coin',
+    purity: '999.9 Fineness (24 Karat)',
+    finenessNumber: 999.9,
+    weight: '31.1035 g / 1.000 oz t',
+    dimensions: '32.6 mm Diameter x 2.8 mm Thickness',
+    serialFormat: 'SR-COIN-XXXX',
+    packaging: 'Airtight Acrylic Capsule & Presentation Box',
+    description: 'An architectural work of numismatic art. The obverse depicts the roaring heraldic Lion of Simha standing over the Dubai skyline, while the reverse features intricate Islamic geometric guilloche patterning.',
+    features: [
+      'High-relief proof strike with reeded security edge',
+      'Micro-engraved mint year and latent security image',
+      'Includes numbered certificate of authenticity',
+      'Ideal for heirloom gifting and premier bullion portfolios'
+    ],
+    badge: 'Numismatic Masterpiece',
+    spotMultiplier: 1,
+    premiumPercent: 2.8
+  },
+  {
+    id: 'gold-granules-1kg',
+    name: '999.9 Pure Gold Casting Granules',
+    metal: 'gold',
+    type: 'granules',
+    purity: '999.9 Fineness',
+    finenessNumber: 999.9,
+    weight: '1,000 g sealed canister',
+    dimensions: 'Spherical shot (2.0 – 4.5 mm diameter)',
+    serialFormat: 'SR-GRAN-XXXX',
+    packaging: 'Hermetically Sealed Security Canister with Tamper Ring',
+    description: 'Ultra-pure water-atomized gold grains designed specifically for high-end master jewelers, alloying master-batches, and precision investment casting with zero gas porosity.',
+    features: [
+      'Uniform granule geometry for rapid induction melting',
+      'Total base metal impurities below 10 parts per million',
+      'Zero lead, bismuth, or arsenic residue',
+      'Certified batch assay report attached to every canister'
+    ],
+    badge: 'Jewellery Manufacture',
+    spotMultiplier: 1000 / 31.1034768,
+    premiumPercent: 0.6
+  },
+  {
+    id: 'silver-cast-1kg',
+    name: '1 Kilogram Fine Silver Cast Bar',
+    metal: 'silver',
+    type: 'cast',
+    purity: '999.0 Fineness',
+    finenessNumber: 999.0,
+    weight: '1,000 g / 32.1507 oz t',
+    dimensions: '118.0 x 53.0 x 14.0 mm',
+    serialFormat: 'SR-AG-1KG-XXXX',
+    packaging: 'Vacuum Shrink Wrap with Individual Assay Serial Card',
+    description: 'Poured from electrolytic silver crystals refined in our Moebius cell batteries. Clean, mirror-reflective top surface with crisp deep-stamped hallmarking.',
+    features: [
+      'Certified 999.0+ pure silver fineness',
+      'Deep stamped hallmark, serial, and net weight',
+      'Low premium over silver spot price',
+      'Substantial weight and industrial heft'
+    ],
+    badge: 'Best Value Silver',
+    spotMultiplier: (1000 / 31.1034768),
+    isSilver: true,
+    premiumPercent: 3.5
+  },
+  {
+    id: 'silver-ingot-100oz',
+    name: '100 oz Institutional Silver Ingot',
+    metal: 'silver',
+    type: 'cast',
+    purity: '999.0 Fineness',
+    finenessNumber: 999.0,
+    weight: '3,110.35 g / 100.00 oz t',
+    dimensions: '168.0 x 78.0 x 24.0 mm',
+    serialFormat: 'SR-AG-100OZ-XXXX',
+    packaging: 'Heavy Wooden Crate or Sealed Plastic Shroud',
+    description: 'The preferred commercial silver denomination for hedge funds, precious metal depositories, and corporate balance sheet diversification.',
+    features: [
+      'Standardized 100 troy ounce commercial format',
+      'Serialized and cataloged in the Simha ledger',
+      'Low fabrication markup per ounce',
+      'Direct loco-Dubai vault receipt settlement available'
+    ],
+    badge: 'Institutional Silver',
+    spotMultiplier: 100,
+    isSilver: true,
+    premiumPercent: 2.9
+  }
+];

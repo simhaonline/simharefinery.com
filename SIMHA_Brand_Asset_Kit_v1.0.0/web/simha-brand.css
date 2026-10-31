@@ -1,0 +1,13 @@
+/* SIMHA brand tokens — colors sampled from the supplied brand files. */
+:root {
+  --simha-navy: #2E3761;
+  --simha-navy-vertical-source: #344069;
+  --simha-gold: #FBBA03;
+  --simha-yellow: #E8E006;
+  --simha-green: #88BD31;
+  --simha-turquoise: #16A7B5;
+  --simha-orange: #F18D58;
+  --simha-blue: #156BA6;
+  --simha-white: #FFFFFF;
+  --simha-black: #000000;
+}
